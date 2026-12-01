@@ -201,7 +201,7 @@ async function wordX(id){const r=await get(id),T=await unzip(b64(TPL)),v=vals(r)
  const fs=Object.keys(T).map(n=>({n,d:n=='word/document.xml'?u8(x):n=='word/_rels/document.xml.rels'?u8(rel):T[n]}));
  const a=document.createElement('a');a.href=URL.createObjectURL(zip([...fs,...med]));a.download=(r.fname||'Contramuestra')+'.docx';a.click()}
 
-const DEFAULT_URL='';
+const DEFAULT_URL='https://script.google.com/macros/s/AKfycbyrio6WXP_GU7ualmtWYJdHomB66ec5yOWq_lfwc06wN0V0tLUGo_S19dvnwujDPGtU/exec';
 const K256=[],H0=[];(()=>{const pr=[];for(let n=2;pr.length<64;n++)if(pr.every(p=>n%p))pr.push(n);pr.forEach((p,i)=>{K256[i]=Math.floor((Math.cbrt(p)%1)*2**32);if(i<8)H0[i]=Math.floor((Math.sqrt(p)%1)*2**32)})})();
 function sha(m){const b=new TextEncoder().encode(m),l=b.length,n=((l+9+63)>>6)<<6,w=new Uint8Array(n);w.set(b);w[l]=128;new DataView(w.buffer).setUint32(n-4,l*8,false);
  let h=H0.slice();const ro=(x,k)=>(x>>>k)|(x<<(32-k));
